@@ -2,7 +2,7 @@ name: Meta Ads Daily Report
 
 on:
   schedule:
-    - cron: '0 12 * * *'
+    - cron: '55 11 * * 1-6'
   workflow_dispatch:
 
 jobs:
